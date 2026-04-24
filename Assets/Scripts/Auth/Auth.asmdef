@@ -1,0 +1,20 @@
+{
+    "name": "Auth",
+    "rootNamespace": "Auth",
+    "references": [
+        "UniTask",
+        "CGK",
+        "CGK.WebKit",
+        "Newtonsoft.Json",
+        "Google.Play.Games"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+{
+  "name": "com.cgk.auth",
+  "version": "0.0.1",
+  "displayName": "Auth Client",
+  "description": "Unity Authentication Client Library with support for Device, Google, Facebook, and Google Play authentication providers.",
+  "unity": "2022.3",
+  "type": "library",
+  "dependencies": {
+    "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.3.2",
+    "com.suvorov.common": "https://github.com/Suvorovm/CGK.git#0.0.60",
+    "com.cgk.webkit": "https://github.com/Suvorovm/Unity-Fluent-WebKit.git#0.0.1",
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  },
+  "author": {
+    "name": "Suvorovm",
+    "email": "royming06@gmail.com"
+  },
+  "keywords": [
+    "auth",
+    "authentication",
+    "login",
+    "unitask"
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<auth>
+    <provider providerType="device">
+        <param key="authSalt" value=":aER73+up4{s"/>
+    </provider>
+
+    <provider providerType="google">
+        <param key="redirectUri" value="testRedirect"/>
+        <param key="webClientId" value="webClientU"/>
+    </provider>
+</auth>
