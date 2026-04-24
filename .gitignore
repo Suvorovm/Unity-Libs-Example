@@ -161,4 +161,5 @@ sysinfo.txt
 
 # End of https://www.toptal.com/developers/gitignore/api/rider,unity
 
-/Assets/Freeplay/Modules/Module.Firebase/
+Assets/FacebookSDK/SDK/Resources/FacebookSettings.asset
+.utmp/
